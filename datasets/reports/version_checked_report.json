@@ -1,0 +1,66 @@
+[
+    {
+        "package": "glob",
+        "installed_version": "13.0.7",
+        "dependency_type": "transitive",
+        "environment": "development",
+        "vulnerability_id": "GHSA-c6wh-w8c3-cv3g",
+        "affected_by_advisory": true
+    },
+    {
+        "package": "glob",
+        "installed_version": "13.0.7",
+        "dependency_type": "transitive",
+        "environment": "development",
+        "vulnerability_id": "GHSA-qxr8-q827-836c",
+        "affected_by_advisory": true
+    },
+    {
+        "package": "minimatch",
+        "installed_version": "10.2.6",
+        "dependency_type": "transitive",
+        "environment": "development",
+        "vulnerability_id": "GHSA-c859-jr93-m5j4",
+        "affected_by_advisory": true
+    },
+    {
+        "package": "minimatch",
+        "installed_version": "10.2.6",
+        "dependency_type": "transitive",
+        "environment": "development",
+        "vulnerability_id": "GHSA-g3hv-75wg-m249",
+        "affected_by_advisory": true
+    },
+    {
+        "package": "glob",
+        "installed_version": "10.5.0",
+        "dependency_type": "transitive",
+        "environment": "development",
+        "vulnerability_id": "GHSA-3g3m-2fjr-6pw4",
+        "affected_by_advisory": true
+    },
+    {
+        "package": "glob",
+        "installed_version": "10.5.0",
+        "dependency_type": "transitive",
+        "environment": "development",
+        "vulnerability_id": "GHSA-c6wh-w8c3-cv3g",
+        "affected_by_advisory": true
+    },
+    {
+        "package": "minimatch",
+        "installed_version": "9.0.9",
+        "dependency_type": "transitive",
+        "environment": "development",
+        "vulnerability_id": "GHSA-c859-jr93-m5j4",
+        "affected_by_advisory": true
+    },
+    {
+        "package": "minimatch",
+        "installed_version": "9.0.9",
+        "dependency_type": "transitive",
+        "environment": "development",
+        "vulnerability_id": "GHSA-g3hv-75wg-m249",
+        "affected_by_advisory": true
+    }
+]
